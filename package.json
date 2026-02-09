@@ -1,0 +1,27 @@
+{
+  "name": "proyecto-5-nosql",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cristian250800/PROYECTO-5-noSQL.git"
+  },
+  "keywords": [],
+  "author": "Cristian Mancha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Cristian250800/PROYECTO-5-noSQL/issues"
+  },
+  "homepage": "https://github.com/Cristian250800/PROYECTO-5-noSQL#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
