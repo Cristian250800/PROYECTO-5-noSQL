@@ -1,16 +1,16 @@
 const mongoose = require('mongoose');
 
-const urlDb = 'mongodb://localhost:27017/proyecto-basico-express-movies'
+const MONGO_URI = 'mongodb://127.0.0.1:27017/proyecto-basico-express-movies';
 
-const connect = async () => {
-    try {
-        await mongoose.connect(urlDb, { useNewUrlParser: true, useUnifiedTopology: true});
-        console.log(`Conected with db succesfully`);
-    }catch(error) {
-        console.log('Error to connect with db')
-    };
-}
-
-module.exports = {
-    connect
+const connectDB = async () => {
+  try {
+    await mongoose.connect(MONGO_URI); 
+    console.log('MongoDB connected!');
+  } catch (error) {
+    console.error('Error connecting to MongoDB:', error);
+    throw error;
+  }
 };
+
+module.exports = { 
+    connectDB };
